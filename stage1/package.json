@@ -1,0 +1,17 @@
+{
+  "name": "stage1-priority-inbox",
+  "version": "1.0.0",
+  "description": "Campus Notification Priority Inbox — Stage 1",
+  "main": "priorityInbox.js",
+  "scripts": {
+    "start": "npx ts-node priorityInbox.ts",
+    "start:top15": "npx ts-node priorityInbox.ts 15",
+    "start:top20": "npx ts-node priorityInbox.ts 20"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
